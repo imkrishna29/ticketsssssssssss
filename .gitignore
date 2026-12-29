@@ -1,0 +1,17 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+*.pem
+logs/
+*.log
+npm-debug.log*
+public/tickets/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+coverage/
+dist/
+build/
